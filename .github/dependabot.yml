@@ -5,6 +5,8 @@ updates:
     target-branch: "develop"
     schedule:
       interval: "nightly"
+    assignees:
+      - "JegenThierry"
     commit-message:
       prefix: "chore"
     groups:
@@ -21,6 +23,8 @@ updates:
     target-branch: "develop"
     schedule:
       interval: "nightly"
+    assignees:
+      - "JegenThierry"
     commit-message:
       prefix: "chore"
     groups:
