@@ -4,7 +4,7 @@ updates:
     directory: "/"
     target-branch: "develop"
     schedule:
-      interval: "weekly"
+      interval: "nightly"
     commit-message:
       prefix: "chore"
     groups:
@@ -20,7 +20,7 @@ updates:
     directory: "/liquid-ui"
     target-branch: "develop"
     schedule:
-      interval: "weekly"
+      interval: "nightly"
     commit-message:
       prefix: "chore"
     groups:
