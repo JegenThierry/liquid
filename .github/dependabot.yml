@@ -4,7 +4,7 @@ updates:
     directory: "/"
     target-branch: "develop"
     schedule:
-      interval: "nightly"
+      interval: "daily"
     assignees:
       - "JegenThierry"
     commit-message:
@@ -22,7 +22,7 @@ updates:
     directory: "/liquid-ui"
     target-branch: "develop"
     schedule:
-      interval: "nightly"
+      interval: "daily"
     assignees:
       - "JegenThierry"
     commit-message:
@@ -32,4 +32,6 @@ updates:
         update-types: ["minor", "patch"]
     ignore:
       - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
