@@ -3,7 +3,7 @@ kotlin = "2.4.21"
 spring-boot = "4.2.1"
 spring-dependency-management = "1.1.7"
 jooq = "3.21.10"
-flyway = "12.11.0"
+flyway = "13.15.0"
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
